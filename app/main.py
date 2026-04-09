@@ -1,8 +1,8 @@
 from fastapi import FastAPI, Depends, HTTPException, Query
 from sqlalchemy.orm import Session
-from database import SessionLocal, engine
-import models, schemas, crud
-from config import settings, logger
+from .database import SessionLocal, engine
+from . import models, schemas, crud
+from .config import settings, logger
 from typing import List
 
 models.Base.metadata.create_all(bind=engine)

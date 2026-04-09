@@ -1,7 +1,7 @@
 from sqlalchemy.orm import Session
-import models
+from . import models
 from math import radians, sin, cos, sqrt, atan2
-from config import settings, logger
+from .config import settings, logger
 from typing import List, Optional
 
 def create_address(db: Session, address):

@@ -1,6 +1,6 @@
 from pydantic import BaseModel, Field, validator
 from typing import Optional, List
-from config import settings
+from .config import settings
 
 class AddressBase(BaseModel):
     name: str = Field(..., min_length=1, max_length=255, description="Address name")

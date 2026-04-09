@@ -10,7 +10,7 @@ pip install -r requirements.txt
 
 ```bash
 # Option 1: Using Python module (recommended)
-python -m uvicorn main:app --reload
+python -m uvicorn app.main:app --reload
 
 # Option 2: Using the startup script
 python run.py
